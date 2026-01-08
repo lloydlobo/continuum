@@ -1,0 +1,32 @@
+{
+  "id": 1,
+  "size": 5,
+  "clues": [
+    {
+      "cell": 4,
+      "value": 1
+    },
+    {
+      "cell": 20,
+      "value": 4
+    }
+  ],
+  "walls": [
+    {
+      "cell": 1,
+      "dir": "bottom"
+    },
+    {
+      "cell": 6,
+      "dir": "right"
+    },
+    {
+      "cell": 7,
+      "dir": "bottom"
+    },
+    {
+      "cell": 17,
+      "dir": "right"
+    }
+  ]
+}
